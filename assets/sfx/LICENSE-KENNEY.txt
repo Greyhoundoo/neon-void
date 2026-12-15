@@ -1,0 +1,15 @@
+Звуковые эффекты в этой папке взяты из наборов Kenney (www.kenney.nl):
+
+  • Sci-Fi Sounds (1.0), создан 11.10.2020
+  • Interface Sounds (1.0)
+  • Impact Sounds (1.0)
+
+Лицензия: Creative Commons Zero, CC0 1.0 Universal
+http://creativecommons.org/publicdomain/zero/1.0/
+
+Содержимое можно свободно использовать в личных, образовательных и
+коммерческих проектах. Указание авторства не обязательно, но мы его
+указываем: Kenney, www.kenney.nl.
+
+Файлы переименованы под игровые события; звучание не изменялось.
+Карта соответствия — в SOURCES.md.

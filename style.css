@@ -1,0 +1,66 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #03040a;
+  font-family: 'Bahnschrift', 'Segoe UI', sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: none;
+}
+
+#wrap { position: fixed; inset: 0; }
+
+canvas { position: absolute; display: block; }
+
+#game {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  z-index: 1;
+  background: #04060a;
+  box-shadow: 0 0 60px rgba(0, 0, 0, .55);
+}
+
+#ui {
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ---------- CRT-слой ---------- */
+#crt {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: .22;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, .22) 0px,
+      rgba(0, 0, 0, .22) 1px,
+      rgba(0, 0, 0, 0) 1px,
+      rgba(0, 0, 0, 0) 3px
+    );
+  mix-blend-mode: multiply;
+}
+
+#crt::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 58%, rgba(0,0,0,.35) 100%);
+}
+
+#crt::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(232,163,61,.03), rgba(150,170,180,.02));
+  mix-blend-mode: screen;
+}
+
+body.playing #wrap { cursor: none; }
+body.ui #wrap { cursor: default; }
